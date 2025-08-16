@@ -1,0 +1,545 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <style>
+        .container {
+            /* position: fixed; */
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0px auto;
+            /* justify-self: center; */
+            padding: 25px;
+            background-color: #6d28d9;
+            color: white;
+            font-size: 12px;
+        }
+
+        .supercontainer {
+            position: fixed;
+            width: 100%;
+            background-color: #6d28d9;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Inter', sans-serif;
+        }
+
+        * {
+            margin: 0px 0px;
+            padding: 0px 0px;
+            box-sizing: border-box;
+
+        }
+
+        .nav {
+            gap: 30px;
+            display: flex;
+            align-items: center;
+            font-size: 15px;
+
+        }
+
+
+        .logo {
+            font-size: 24px;
+            font-weight: bolder;
+        }
+
+        #text {
+            padding: 90px;
+            text-align: center;
+            color: white;
+
+            background-color: #6d28d9;
+            max-width: 1200px;
+            margin: 0px auto;
+        }
+
+        .kid {
+            font-size: 3rem;
+            padding: 30px;
+
+        }
+
+        .joy {
+            font-size: 18px;
+            margin-bottom: 60px;
+        }
+
+        .lab {
+            border: 1px solid;
+            border-radius: 30px;
+            padding: 20px 30px;
+            width: max-content;
+            justify-self: center;
+            font-size: 17px;
+            margin-top: 40px;
+            background-color: white;
+            color: #6d28d9;
+            font-weight: bolder;
+            text-decoration: none;
+
+        }
+
+        .ourfeatures {
+            font-size: 2.5rem;
+            text-align: center;
+            font-weight: bolder;
+            margin-top: 20px;
+            padding: 70px;
+            color: #6d28d9;
+        }
+
+        
+
+        .imgbaby {
+            
+              width: 70px;
+            background-color: #6d28d9;
+            height: 70px;
+            border-radius: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+        .imgbaby2 {
+             width: 70px;
+            background-color: #6d28d9;
+            height: 70px;
+            border-radius: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .imgbaby3 {
+            width: 70px;
+            
+            height: 70px;
+            border-radius: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .fastperformance {
+            border: 1px solid white;
+            width: 27%;
+            height: 40%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px gainsboro;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 15px 15px;
+            gap: 18px;
+        }
+
+        .secure {
+            border: 1px solid white;
+            width: 27%;
+            height: 40%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px gainsboro;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 15px 15px;
+            gap: 18px;
+        }
+
+        .support {
+            border: 1px solid white;
+            width: 27%;
+            height: 40%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px gainsboro;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 15px 15px;
+            gap: 18px;
+        }
+
+        .firsthead {
+            margin-bottom: -10px;
+            font-weight: bolder;
+            font-size: larger;
+        }
+
+        input {
+            width: 100%;
+        }
+
+        .secondhead {
+            margin-bottom: 10px;
+            font-weight: bolder;
+            font-size: larger;
+        }
+
+        .thirdhead {
+            margin-bottom: 10px;
+            font-weight: bolder;
+            font-size: larger;
+        }
+
+        .youth {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        #body2 {
+            padding-top: 20px;
+            padding-bottom: 70px;
+            background-color: #f9fafa;
+            max-width: 1200px;
+            margin: 0px auto;
+        }
+
+        #abouttechflow {
+            border: 1px;
+            height: 30rem;
+            max-width: 1200px;
+            margin: 0px auto;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 5px 30px;
+
+
+        }
+
+        .aboutcontent {
+            border: 1px;
+            width: 50%;
+            margin-right: 40px;
+            line-height: 1.5;
+            font-size: 17px;
+            margin-top: -10px;
+
+
+        }
+
+        .techflowimg {
+            border-radius: 10px;
+
+    
+        }
+
+        .abouthead {
+            font-size: 2.5rem;
+            color: #6d28d9;
+        }
+
+        .contactus {
+            /* margin-top: 40px; */
+            padding: 40px 40px;
+            color: #6d28d9;
+            text-decoration: none;
+
+        }
+
+        .touch {
+            font-size: 2.5rem;
+            color: #6d28d9;
+            text-align: center;
+            padding-top: 80px;
+            margin-bottom: 30px;
+        }
+
+        .solutions {
+            text-align: center;
+            font-size: 17px;
+        }
+
+        #body4 {
+            background-color: #f9fafa;
+            padding-bottom: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            
+        }
+        .formcontainer{
+            /* width: 700px; */
+            
+            border: 1px solid white;
+            width:40% ;
+            margin: 0px auto;
+            border-radius: 10px;
+            padding: 30px 25px;
+            background-color: white;
+            margin: 30px 0;
+            box-shadow: 0 5px 15px #e0e3e3;
+        }
+        
+        .form {
+            max-width: 700px;
+        }
+
+        .name {
+            border: 1px solid #e0e3e3;
+            margin-top: 10px;
+            padding: 18px 10px;
+            border-radius: 5px;
+        }
+
+        .home {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .features {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .about {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .contact {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .mission {
+            margin-bottom: 40px;
+        }
+
+        .father1 {
+            background-color: #6d28d9;
+
+        }
+
+        .father1i {
+            background-color: #6d28d9;
+        }
+
+        .father2 {
+            background-color: #f9fafa;
+            margin: 0px auto;
+        }
+
+        .Message {
+            padding-bottom: 108px;
+            border: 1px #e0e3e3 solid;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        label {
+            color: #6d28d9;
+            font-weight: bolder;
+            font-size: 15px;
+        }
+        
+
+        .sendsubmit {
+            border: 1px;
+            border-radius: 20px;
+            width: max-content;
+            padding: 10px 20px;
+            background-color: #6d28d9;
+            color: white;
+            font-weight: 700;
+            margin-top: 30px;
+            text-decoration: none;
+
+        }
+        select{
+            width: 100%;
+        }
+        footer{
+            background-color: #1e293b;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        textarea{
+            width: 100%;
+        }
+        label{
+            text-align: left;
+        }
+        @media (max-width: 650px){
+            body{
+                /* overflow-x: hidden; */
+            }
+            .youth{
+                flex-direction: column;
+                /* width: 100%; */
+            }
+            .nav{
+                display: none;
+            }
+            .kid{
+                font-size: 20px;
+            }
+            .joy{
+                font-size: 15px;
+            }
+            .fastperformance{
+                width: 100%;
+            }
+            .secure{
+                width: 100%;
+            }
+            .support{
+                width: 100%;
+            }
+            #abouttechflow{
+                flex-direction: column;
+                margin-bottom: 15rem;
+            }
+            .aboutcontent{
+                width: 100%;
+            }
+            .techflowimg{
+                margin-top: 2rem;
+            }
+            .formcontainer{
+             width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="father1">
+        <div class="supercontainer">
+            <header class="container">
+                <div class="logo">TechFlow</div>
+                <nav class="nav">
+                    <div><a href="#text" class="home">Home</a></div>
+                    <div> <a href="#body2" class="features">Features</a></div>
+                    <div><a href="#abouttechflow" class="about">About</a></div>
+                    <div> <a href="#body4" class="contact">Contact</a></div>
+                </nav>
+            </header>
+        </div>
+        <section id="text">
+            <h1 class="kid">Modern Tech Solutions</h1>
+            <p class="joy">Transforming businesses with cutting-edge technology and innovative approaches</p>
+            <div><a href="#body4" class="lab">Get Started</a></div>
+        </section>
+    </div>
+    <div class="father2">
+        <section id="body2">
+            <div class="ourfeatures">Our Features</div>
+            <div class="youth">
+                <div class="fastperformance">
+                    <div class="">
+                        <img class="imgbaby" src="freepik__the-style-is-candid-image-photography-with-natural__23151.png" alt="" srcset="">
+                    </div>
+                    <div class="firsthead">Fast Performance</div>
+                    Lightning-fast
+                    solutions that deliver results in record time
+                </div>
+                <div class="secure">
+                    <div class="">
+                        <img class="imgbaby2" src="freepik__animated-futuristic-silver-padlock-with-neon-light__23148.png" alt="">
+                    </div>
+                    <div>
+                        <div class="secondhead">Secure & Reliable</div> Enterprise-grade security with 99.9%
+                        uptime guarantee
+                    </div>
+                </div>
+                <div class="support">
+                    <div class=""><img class="imgbaby3" src="freepik__the-style-is-candid-image-photography-with-natural__23149.png" alt=""></div>
+                    <div>
+                        <div class="thirdhead"> 24/7 support</div>Round-the-clock
+                        customer support whenever you need help
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div class="father3">
+        <section id="abouttechflow">
+            <div class="aboutcontent">
+                <h1 class="abouthead">About TechFlow</h1><br>
+                <p> We are a team of passionate developers and designers
+                    creating innovative solutions for modern businesses.
+                </p><br>
+                <p class="mission">Our mission is to simplify complex technology and
+                    make it accessible to everyone
+                </p>
+                <div> <a href="#body4" class="contactus">Contact Us</a></div>
+            </div>
+            <div class="flowimg">
+                <img class="techflowimg"   src="techflow.jpg" alt="" height="300rem">
+            </div>
+        </section>
+    </div>
+    <section id="body4">
+        <h1 class="touch">Get In Touch</h1>
+        <p class="solutions">Ready to transform your business with our solutions? Contact us today.</p>
+        <div class="formcontainer">
+            <form action="" method="get" class="form">
+                <label for="Name">Your Name</label>
+                <input type="text" class="name" required><br>
+                <label for="Email">Email Address</label>
+                <input type="email" name="" id="" class="name" required>
+                <br>
+                <label for="Company Name">Company Name</label>
+                <input type="text" name="" id="" class="name" required>
+                <br>
+                <label for="service"> Service Interested In</label>
+                <select name="Service" id="Service" class="name" required>
+                    <div class="options">
+                        <option value="select"> Select a service</option>
+                        <option value="Web">Web Development</option>
+                        <option value="App">App Development</option>
+                        <option value="Tech"> Tech Consulting</option>
+                        <option value="other">Other</option>
+                    </div>
+                </select><br>
+                <label for="message">Your Message</label>
+                <textarea name="Message" id="" class="Message"></textarea><br>
+                <button type="submit" class="sendsubmit" >Send Message</button>
+            </form>
+        </div>
+
+    </section>
+    <footer>
+        &copy; 2025 TechFlow. All rights reserved
+    </footer>
+</body>
+
+</html>
